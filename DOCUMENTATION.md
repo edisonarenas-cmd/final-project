@@ -1,9 +1,13 @@
 # Retail Management System — Technical Documentation
 
-**Course:** ITEC 116 — Systems Integration Backend Prototype  
-**System:** Retail Management System  
-**Student:** Edison Arenas (confirm name/section before submission)  
-**GitHub repository:** Add your public repository URL after publishing  
+**Course:** ITEC 116 — Systems Integration Backend Prototype
+
+**System:** Retail Management System
+
+**Student:** Edison Arenas, BSIT 4-A
+
+**GitHub repository:** https://github.com/edisonarenas-cmd/final-project
+
 **Demo video:** Add your shareable video URL after recording
 
 ## 1. Project Overview
