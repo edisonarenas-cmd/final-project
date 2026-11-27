@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+coverage/
+*.log
+.DS_Store
+*.tsbuildinfo
+.agents/
+.claude/
+AGENTS.md
+CLAUDE.md
+test/
+**/*.spec.ts
+vitest.config.*
